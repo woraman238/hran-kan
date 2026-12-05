@@ -1,0 +1,19 @@
+{
+  "name": "หารกัน · Harn-Kan",
+  "short_name": "หารกัน",
+  "description": "เว็บแอปบันทึกค่าใช้จ่ายและหารบิลกับเพื่อนๆ แยกรายเมนู VAT/Service Charge กองกลาง เคลียร์หนี้อัจฉริยะ พร้อม QR พร้อมเพย์",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
