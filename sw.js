@@ -1,4 +1,4 @@
-const C = 'harnkan-v1';
+const C = 'harnkan-v2';
 const CORE = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
